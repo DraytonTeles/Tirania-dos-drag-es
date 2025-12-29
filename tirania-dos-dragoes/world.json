@@ -1,0 +1,72 @@
+{
+  "title": "Tirania dos Dragões Pt1 - Tesouro da Rainha Dragão",
+  "version": "1.0.0",
+  "packs": [
+    {
+      "label": "Magias",
+      "name": "magias",
+      "path": "packs/magias.db",
+      "system": "dnd5e",
+      "private": false,
+      "type": "Item",
+      "flags": {}
+    },
+    {
+      "label": "Monstros Criados",
+      "name": "monstros-criados",
+      "path": "packs/monstros-criados.db",
+      "system": "dnd5e",
+      "private": false,
+      "type": "Actor",
+      "flags": {}
+    },
+    {
+      "label": "Itens",
+      "name": "itens",
+      "path": "packs/itens.db",
+      "system": "dnd5e",
+      "private": false,
+      "type": "Item",
+      "flags": {}
+    },
+    {
+      "label": "Magias de Cura Reduzidas",
+      "type": "Item",
+      "name": "magias-de-cura-reduzidas",
+      "path": "packs/magias-de-cura-reduzidas.db",
+      "system": "dnd5e",
+      "private": false,
+      "flags": {}
+    },
+    {
+      "name": "caracteristicas-raciais",
+      "label": "Características Raciais",
+      "path": "packs/caracteristicas-raciais.db",
+      "private": false,
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {}
+    },
+    {
+      "label": "Características Raciais",
+      "type": "Item",
+      "name": "caracteristicas-raciais",
+      "path": "packs/caracteristicas-raciais.db",
+      "system": "dnd5e",
+      "private": false,
+      "flags": {}
+    }
+  ],
+  "system": "dnd5e",
+  "background": "systems/dnd5e/Tesouro%20da%20Rainha%20Drag%C3%83%C2%A3o.jpg",
+  "coreVersion": "10.285",
+  "resetKeys": false,
+  "safeMode": false,
+  "systemVersion": "2.0.3",
+  "id": "tirania-dos-dragoes",
+  "compatibility": {
+    "verified": "10.285",
+    "minimum": "10"
+  },
+  "description": "<p></p>"
+}
